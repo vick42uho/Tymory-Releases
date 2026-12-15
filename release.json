@@ -1,12 +1,12 @@
 {
-  "version": "0.0.0",
-  "versionCode": 0,
-  "releaseTitle": "",
-  "releaseNotes": "",
-  "publishedAt": null,
-  "apkFileName": null,
-  "apkFileSize": null,
-  "apkDownloadUrl": null,
-  "releasePageUrl": "https://github.com/vick42uho/Tymory-Releases/releases",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "releaseTitle": "Tymory v1.0.0",
+  "releaseNotes": "- เปิดตัว Tymory เวอร์ชันแรก",
+  "publishedAt": "2026-12-15",
+  "apkFileName": "Tymory-v1.0.0-b1.apk",
+  "apkFileSize": 63218359,
+  "apkDownloadUrl": "https://github.com/vick42uho/Tymory-Releases/releases/download/v1.0.0-b1/Tymory-v1.0.0-b1.apk",
+  "releasePageUrl": "https://github.com/vick42uho/Tymory-Releases/releases/tag/v1.0.0-b1",
   "iosAppStoreUrl": null
 }
